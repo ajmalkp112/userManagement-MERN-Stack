@@ -1,0 +1,24 @@
+*{
+  box-sizing: border-box;
+}
+
+.indented{
+  text-indent: 5em;
+  text-align: justify;
+}
+
+#root{
+  display: flex;
+  flex-direction: column;
+}
+
+.box-shadow{
+  box-shadow: 0px 0px 5px rgba(0,0,0,0.3);
+}
+
+.absolute{
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  cursor: pointer;
+}
